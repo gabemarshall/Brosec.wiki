@@ -8,7 +8,7 @@ Brosec is a terminal based reference utility designed to help infosec bros and b
 ### Installation
 Need help getting Brosec up and running? Check the [README](https://github.com/gabemarshall/Brosec/blob/master/README.md) file.
 
-### [Getting Started](GettingStarted)
+### [Getting Started](Getting-Started)
 
 ### Brosec Terminal
 
