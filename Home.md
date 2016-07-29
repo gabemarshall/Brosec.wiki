@@ -8,9 +8,26 @@ Brosec is a terminal based reference utility designed to help infosec bros and b
 ### Installation
 Need help getting Brosec up and running? Check the [README](https://github.com/gabemarshall/Brosec/blob/master/README.md) file.
 
-### [Getting Started](GettingStarted.md)
+### [Getting Started](GettingStarted)
 
-### Brosec
+### Brosec Terminal
+
+![](https://i.imgur.com/wHnjX8h.png)
+
+The brosec terminal is the primary function of brosec, and can be started simply by running ```bros``` from the command line.
+
+The terminal consists of multiple categories of useful commands and payloads that might be helpful during your daily work in information security.
+
+##### [Information Gathering](main/InformationGathering)
+
+##### [Linux](main/Linux)
+
+##### [Windows](main/Windows)
+
+##### [Web](main/Web)
+
+##### [Miscellaneous](main/Misc)
+
 
 ### Brosec Auxiliary Modules
 
