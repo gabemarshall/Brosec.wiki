@@ -18,15 +18,15 @@ The brosec terminal is the primary function of brosec, and can be started simply
 
 The terminal consists of multiple categories of useful commands and payloads that might be helpful during your daily work in information security.
 
-##### [Information Gathering](main/InformationGathering)
+##### Information Gathering
 
-##### [Linux](main/Linux)
+#### Linux
 
-##### [Windows](main/Windows)
+##### Windows
 
-##### [Web](main/Web)
+##### Web
 
-##### [Miscellaneous](main/Misc)
+##### Miscellaneous
 
 
 ### Brosec Auxiliary Modules
