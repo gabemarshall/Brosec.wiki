@@ -51,4 +51,4 @@ Instead of manually typing in the entire address, you can save some time by incl
 Want to start fresh and delete all variables? Simply enter ```bros clean``` from the command line. This command will delete the json file stored at ```/var/tmp/bros.db``` or ```%TEMP%\bros.db```
 
 
-At this point you have a basic understanding of how to use Brosec. At this point I'd recommend checking out some of the Brosec <strong>[Auxiliary Modules](aux/Home)</strong>
+At this point you have a basic understanding of how to use Brosec. At this point I'd recommend checking out some of the Brosec Auxiliary Modules [bros http](bros-http)
