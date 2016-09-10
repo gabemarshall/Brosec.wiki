@@ -8,6 +8,10 @@ This will start a web server on port 8000.
 
 If you want to change the port, simply enter ```bros http <port>```
 
+A simple file uploader is available at /upload when the ```--upload``` option is passed.
+
+Basic authentication is enabled when the ```--username=foo``` and ```--password=bar``` options are passed.
+
 #### HTTPS
 
 You can also initiate an HTTPS server by running ```bros https```
