@@ -20,14 +20,13 @@ The terminal consists of multiple categories of useful commands and payloads tha
 
 ##### Information Gathering
 
-#### Linux
+##### Linux
 
 ##### Windows
 
 ##### Web
 
 ##### Miscellaneous
-
 
 ### Brosec Auxiliary Modules
 
