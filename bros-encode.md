@@ -36,6 +36,7 @@ bros decode '%253Cscript%253Ealert%25281%2529%253C%252Fscript%253E' url 2
 
 See ```bros 63``` for more examples.
 
+<br>
 ### Bros Encode Interactive Mode
 
 ```bros encode```
