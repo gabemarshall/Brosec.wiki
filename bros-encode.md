@@ -2,7 +2,38 @@
 
 The Bros Encode module was designed with pentesters in mind that often need to encode and decode various payloads (similar to using Burp Suite's encode/decode feature).
 
-The encode module has two modes, interactive and standard.
+The encode module has two modes, interactive and standard. Both modes currently support <b>URL</b>, <b>HTML</b>, <b>Base64</b>, <b>ASCII hex</b>, <b>MD5</b>, <b>SHA1</b>, and <b>SHA256</b>. 
+
+#### Bros Encode Standard Mode
+
+The Bros Encode Standard Mode allows for quick encoding/decoding/hashing for an input string. 
+
+For example, to URL encode an XSS payload, you can enter the following:
+
+```
+bros encode '<script>alert(1)</script>' url
+```
+![](https://i.imgur.com/EgTMG88.png)
+
+You can double url encode the string with
+
+```
+bros encode '<script>alert(1)</script>' url 2
+```
+
+Which can be abbreviated as
+
+```
+bros enc '<script>alert(1)</script>' u2
+```
+
+You can perform the reverse by entering
+
+```
+bros decode '%253Cscript%253Ealert%25281%2529%253C%252Fscript%253E' url 2
+```
+
+See ```bros 63``` for more examples.
 
 #### Bros Encode Interactive Mode
 
@@ -18,9 +49,9 @@ Will start the encode module in interactive mode with the user input already fil
 
 At any time, you can exit and save the <strong>Output</strong> field to your clipboard by pressing the return key.
 
-#### Bros Encode - Encoding Types
+#### Changing Encoding Types
 
-Bros Encode supports <b>URL Encoding</b>, <b>HTML</b>, <b>Base64</b>, <b>ASCII hex</b>, <b>MD5</b>, <b>SHA1</b>, and <b>SHA256</b>. In interactive mode, you can cycle through the available encoding types by pressing ```Ctrl + t```
+In interactive mode you can cycle through the available encoding types by pressing ```Ctrl + t```
 
 ![](https://i.imgur.com/s4sSvZo.png)
 
