@@ -1,8 +1,8 @@
 ## Bros Encode Auxiliary Module
 
-The Bros Encode module was designed with pentesters in mind that often need to encode and decode various payloads (similar to using Burp Suite's encode/decode feature).
+The Bros Encode module was designed with pentesters in mind who are often needing to encode and decode various payloads (similar to using Burp Suite's encode/decode feature).
 
-The encode module has two modes, interactive and standard. Both modes currently support <b>URL</b>, <b>HTML</b>, <b>Base64</b>, <b>ASCII hex</b>, <b>MD5</b>, <b>SHA1</b>, and <b>SHA256</b>. 
+The encode module has two modes, standard and interactive. Both modes currently support <b>URL</b>, <b>HTML</b>, <b>Base64</b>, <b>ASCII hex</b>, <b>MD5</b>, <b>SHA1</b>, and <b>SHA256</b>. 
 
 <br>
 ### Bros Encode Standard Mode
